@@ -1,0 +1,68 @@
+.item-card {
+    background-color: #1f2a2e;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    height: 110px;             /* Equal height like second image */
+    width: 280px;              /* Adjust as per your layout */
+    justify-content: space-between;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Image Container */
+.item-img-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Product Image */
+.item-image {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid white;
+}
+
+/* Add Button */
+.add-btn {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+/* Style the existing button */
+.btn.btn-success.btn-sm {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #28a745 !important; /* green */
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+/* Add + symbol inside the button */
+.btn.btn-success.btn-sm::after {
+    content: "+"; 
+}
+.item-card .d-flex {
+    gap: 10px;   /* you can change 10px to 15px or 8px */
+}
+

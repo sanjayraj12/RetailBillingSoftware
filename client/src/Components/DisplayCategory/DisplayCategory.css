@@ -1,0 +1,47 @@
+/* DisplayCategory.css */
+
+/* Main container styling */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* center the items */
+  align-items: stretch;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 0;
+  gap: 20px; /* spacing between cards */
+}
+
+/* Each column/card wrapper */
+.col-md-3,
+.col-sm-6 {
+  flex: 1 1 220px; /* responsive sizing */
+  max-width: 250px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+/* Smooth hover animation */
+.col-md-3:hover .Category-ondragover,
+.col-sm-6:hover .Category-ondragover {
+  transform: translateY(-4px);
+  transition: 0.3s ease-in-out;
+}
+
+/* For mobile screens */
+@media (max-width: 768px) {
+  .col-md-3,
+  .col-sm-6 {
+    flex: 1 1 45%;
+    max-width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .col-md-3,
+  .col-sm-6 {
+    flex: 1 1 90%;
+    max-width: 90%;
+  }
+}
